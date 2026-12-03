@@ -1,0 +1,6 @@
+{
+  "name": "qa1203-workers-git-builds",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-28",
+  "observability": { "enabled": true }
+}
